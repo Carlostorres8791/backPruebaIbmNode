@@ -1,0 +1,14 @@
+[2025-08-25 10:32:56] INFO: Servicor inicado en el puerto 3000
+[2025-08-25 10:34:18] WARN: Login fallido: admin
+[2025-08-25 10:35:12] INFO: Login existoso: admin
+[2025-08-25 10:36:05] INFO: Servidor inicado en el puerto 3000
+[2025-08-25 10:39:41] INFO: Servidor inicado en el puerto 3000
+[2025-08-25 10:39:49] INFO: Servidor detenido por Ctrl + C
+[2025-08-25 10:42:20] INFO: Servidor inicado en el puerto 3000
+[2025-08-25 10:43:29] INFO: Login existoso: admin
+[2025-08-25 10:44:03] INFO: Servidor detenido por Ctrl + C
+[2025-08-25 10:44:28] INFO: Servidor inicado en el puerto 3000
+[2025-08-25 10:44:31] INFO: Servidor detenido
+[2025-08-25 10:46:58] INFO: Servidor inicado en el puerto 3000
+[2025-08-25 10:47:23] INFO: Login existoso: admin
+[2025-08-25 10:51:22] INFO: Servidor detenido

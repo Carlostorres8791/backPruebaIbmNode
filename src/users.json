@@ -1,0 +1,13 @@
+{
+  "users": [
+    {
+      "user": "admin",
+      "password": "1234",
+      "firstName": "Carlos",
+      "lastName": "Torres",
+      "age": 37,
+      "profilePhoto": "carlos.jpeg",
+      "video": "5Mv5xoz08Mo"
+    }
+  ]
+}
